@@ -1,0 +1,12 @@
+﻿--- NEURAL DIAGNOSTICS START ---
+Loading environment from: C:\Users\rpram\Desktop\Project\backend\.env
+
+[STEP 1] Testing Anthropic (Claude)...
+>> Key found (starts with: sk-ant-api...)
+>> Anthropic FAIL (Standard): Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYTw8X1Sy2rvuyUqfYghG'}
+
+[STEP 2] Testing OpenAI (GPT-4o)...
+>> Key found (starts with: sk-proj-kr...)
+>> OpenAI FAIL: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************uE4A. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+
+--- NEURAL DIAGNOSTICS END ---
